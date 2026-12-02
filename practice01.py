@@ -62,10 +62,10 @@
 
 # Q6. Pass or Fail Ask the user for marks out of 100. Print "Pass" if marks are above; otherwise print "Fail" 
 
-marks=int(input("Enter your marks : "))
-if marks>=40 and marks<=100:
-    print(f"{marks} you are promoted :")
-elif marks<=33 and marks>=0:
-    print(f"{marks} sorry doo hard work")
-else:
-    print("Invaild input")
+# marks=int(input("Enter your marks : "))
+# if marks>=40 and marks<=100:
+#     print(f"{marks} you are promoted :")
+# elif marks<=33 and marks>=0:
+#     print(f"{marks} sorry doo hard work")
+# else:
+#     print("Invaild input")
