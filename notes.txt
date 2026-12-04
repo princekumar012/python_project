@@ -1,0 +1,165 @@
+# Module 1: Python Fundamentals
+
+This module introduces Python variables, built-in data types, data structures, and user input. Read each section, run the examples, then complete the practice tasks.
+
+## Learning Goals
+
+By the end of this module, you should be able to:
+
+- Explain what a variable is and choose a valid variable name.
+- Recognize common Python data types.
+- Describe what a data structure is and when to use common collection types.
+- Create tuples, sets, and dictionaries.
+- Read keyboard input and convert it to another type when needed.
+
+## 1. Variables
+
+A **variable** is a name that refers to a value. You create or update a variable with the assignment operator (`=`):
+
+```python
+age = 43
+name = "Prince"
+cgpa = 67.6
+```
+
+Python uses the value to determine its type. You can inspect a value's type with `type()`:
+
+```python
+print(type(age))   # <class 'int'>
+print(type(name))  # <class 'str'>
+print(type(cgpa))  # <class 'float'>
+```
+
+### Variable naming rules
+
+- A name must start with a letter (`a`–`z`, `A`–`Z`) or an underscore (`_`).
+- After the first character, it may contain letters, digits, and underscores.
+- Names are case-sensitive: `age` and `Age` are different names.
+- Do not use Python keywords such as `if`, `for`, or `while` as variable names.
+- By convention, use lowercase words separated by underscores, such as `student_name`.
+
+```python
+student_age = 32  # Valid
+_a = 1             # Valid
+__nice_45 = 45     # Valid
+
+# 34age = 4         # Invalid: a name cannot start with a digit
+# a$$ge = 45        # Invalid: '$' is not allowed in a name
+```
+
+## 2. Common Built-in Data Types
+
+| Type | Description | Example |
+|---|---|---|
+| `int` | Whole numbers | `10`, `-5` |
+| `float` | Numbers with a decimal point | `3.14`, `-0.001` |
+| `str` | Text enclosed in quotes | `"hello"`, `'Python'` |
+| `bool` | Truth values | `True`, `False` |
+| `list` | Ordered, changeable collection | `[1, 2, 3]` |
+| `tuple` | Ordered, unchangeable collection | `(1, 2, 3)` |
+| `set` | Collection of unique values | `{1, 2, 3}` |
+| `dict` | Key-value mapping | `{"name": "Prince", "age": 25}` |
+
+`int`, `float`, `str`, and `bool` are basic value types. Lists, tuples, sets, and dictionaries are collection types, often called data structures.
+
+## 3. What Is a Data Structure?
+
+A **data structure** is a way to organize and store data so a program can work with it. Choosing a suitable structure can make it easier to find, add, change, or remove information.
+
+Examples include:
+
+- A list of student names
+- A dictionary containing one student's details
+- A list of books in a library
+- A set of unique course codes
+
+Data structures help organize information and can make operations more convenient and efficient, especially as a program grows.
+
+## 4. Tuples
+
+A **tuple** stores multiple values in one ordered collection. Tuples can contain duplicate values and different data types, but their items cannot be changed after creation.
+
+```python
+student = ("Prince", 25, "Data Science")
+print(student[0])  # Prince
+```
+
+A tuple with one item needs a trailing comma:
+
+```python
+one_item = ("Python",)
+```
+
+## 5. Sets
+
+A **set** stores unique values. Sets are changeable, do not preserve a reliable positional order, and do not support indexing.
+
+```python
+course_codes = {"PY101", "DS101", "PY101"}
+print(course_codes)  # The duplicate "PY101" is stored only once
+
+course_codes.add("DB101")
+```
+
+An empty set is written as `set()`. `{}` creates an empty dictionary.
+
+## 6. Dictionaries
+
+A **dictionary** stores data as key-value pairs. Keys must be unique and hashable; strings and numbers are common key types. Values can repeat, and dictionaries are changeable. They preserve insertion order.
+
+```python
+student = {
+    "name": "Prince",
+    "course": "Data Science",
+}
+
+print(student["name"])
+student["age"] = 25
+```
+
+Assigning a value to an existing key updates that key's value.
+
+A list can hold multiple dictionaries, for example, a list of students:
+
+```python
+students = [
+    {"name": "Prince", "course": "Data Science"},
+    {"name": "Sunny", "course": "CCNA"},
+]
+```
+
+## 7. Getting User Input
+
+Use `input()` to read text typed by the user. It always returns a string, so convert the result when you need a number.
+
+```python
+name = input("What is your name? ")
+print("Hello, " + name + "!")
+
+age = int(input("How old are you? "))
+print("Next year you will be", age + 1)
+```
+
+Use `float()` instead of `int()` when the input may contain a decimal number:
+
+```python
+score = float(input("Enter your score: "))
+print("Your score is", score)
+```
+
+## Practice
+
+- [ ] Create variables for your name, age, and a score. Print each value and its type.
+- [ ] Write three valid variable names and identify two invalid ones.
+- [ ] Create a tuple with three favorite subjects and print the first item.
+- [ ] Create a set containing repeated numbers and observe that duplicates are removed.
+- [ ] Create a dictionary with a student's name and course, then add an age.
+- [ ] Ask the user for two numbers and print their sum.
+
+## Module Checklist
+
+- [ ] I understand variables and naming rules.
+- [ ] I can identify common built-in data types.
+- [ ] I understand the purpose of data structures.
+- [ ] I can create and use tuples, sets, and dictionaries.
+- [ ] I know that `input()` returns a string and can convert input when needed.

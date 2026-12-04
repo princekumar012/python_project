@@ -1,0 +1,110 @@
+# Python Learning Roadmap
+
+A beginner-friendly roadmap for learning Python, from the fundamentals to data science. Work through the modules in order and check off each topic as you learn it.
+
+## Table of Contents
+
+- [Module 1: Python Fundamentals](#module-1-python-fundamentals)
+- [Module 2: Data Structures](#module-2-data-structures)
+- [Module 3: Programming Logic](#module-3-programming-logic)
+- [Module 4: Functions and Modules](#module-4-functions-and-modules)
+- [Module 5: Object-Oriented Programming](#module-5-object-oriented-programming)
+- [Module 6: Advanced Python](#module-6-advanced-python)
+- [Module 7: Databases and APIs](#module-7-databases-and-apis)
+- [Module 8: Data Science and Visualization](#module-8-data-science-and-visualization)
+- [Suggested Projects](#suggested-projects)
+
+## Module 1: Python Fundamentals
+
+- [ ] Introduction to Python and its uses
+- [ ] Install Python and set up a code editor
+- [ ] Variables and basic data types
+- [ ] Input and output
+- [ ] Type conversion
+- [ ] Comments
+- [ ] Operators
+
+## Module 2: Data Structures
+
+- [ ] Strings
+- [ ] Lists
+- [ ] Tuples
+- [ ] Sets
+- [ ] Dictionaries
+- [ ] Indexing and slicing
+- [ ] Common methods
+- [ ] Indentation
+- [ ] Comprehensions
+
+## Module 3: Programming Logic
+
+- [ ] `if`, `elif`, and `else` statements
+- [ ] `for` and `while` loops
+- [ ] `break` and `continue`
+
+## Module 4: Functions and Modules
+
+- [ ] Define and call functions
+- [ ] Parameters and arguments
+- [ ] Return values
+- [ ] Scope
+- [ ] Lambda functions
+- [ ] Recursion
+- [ ] Built-in functions
+- [ ] Modules and packages
+- [ ] Install packages with `pip`
+
+## Module 5: Object-Oriented Programming
+
+- [ ] Classes and objects
+- [ ] Attributes and methods
+- [ ] Constructors
+- [ ] Inheritance
+- [ ] Polymorphism
+- [ ] Encapsulation and abstraction
+- [ ] Method overriding
+
+## Module 6: Advanced Python
+
+- [ ] File handling
+- [ ] Exception handling
+- [ ] Working with JSON
+- [ ] Iterators
+- [ ] Generators
+- [ ] Decorators
+- [ ] Virtual environments
+
+## Module 7: Databases and APIs
+
+- [ ] Connect Python to MySQL
+- [ ] Connect Python to MongoDB
+- [ ] Perform CRUD operations (create, read, update, delete)
+- [ ] Understand APIs
+- [ ] Send requests to an API and handle responses
+
+## Module 8: Data Science and Visualization
+
+- [ ] NumPy
+- [ ] pandas
+- [ ] Matplotlib
+- [ ] Seaborn
+
+## Suggested Projects
+
+Build small projects as you progress to practice each module:
+
+- [ ] Number guessing game (fundamentals and programming logic)
+- [ ] To-do list in the terminal (data structures and functions)
+- [ ] Contact book (data structures, files, and JSON)
+- [ ] Library or bank account model (object-oriented programming)
+- [ ] Database-backed inventory tracker (databases and CRUD)
+- [ ] Exploratory data analysis notebook (NumPy, pandas, and visualization)
+
+## How to Use This Roadmap
+
+1. Follow the modules in order.
+2. Write and run code for each topic instead of only reading about it.
+3. Build the suggested projects and add your own ideas.
+4. Check off topics as you become comfortable with them.
+
+Happy learning!
